@@ -11,7 +11,7 @@ Ultra Blog 2027 - blogging, SEO and content creation tools - 2027 edition.
 
 ## Repositories
 - [Ultra-Grammarly-Premium-2027](https://github.com/Ultra-Blog-2027/Ultra-Grammarly-Premium-2027)
-- [Ultra-ProWritingAid-2027](https://github.com/Ultra-Blog-2027/Ultra-ProWritingAid-2027)
+- [Ultra-ProWritingAid-Premium-2027](https://github.com/Ultra-Blog-2027/Ultra-ProWritingAid-Premium-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
